@@ -53,7 +53,7 @@ It provides insights into:
 
 ## 📸 Dashboard Preview
 
-![Dashboard Screenshot](./Dashboard_Screenshot.jpg)
+![Dashboard Screenshot](/Dashboard_Screenshot.jpg)
 
 ---
 
